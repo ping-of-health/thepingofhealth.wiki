@@ -17,17 +17,18 @@ Everything about managing your home device
 
 ### Account
 Account Management
-| HTTP Method   | Path          | Description| API Security|
-| ------------- |:-------------:| :-----:    | ----------:|
-| POST    | /account | Create new user account| |
-| GET| /account/{accountId} | Get  user account| |
-| PUT| /account/{accountId} | Update  user account| |
+
+| HTTP Method   | Path          | Description | API Security|
+| ------------- |:-------------:| :---------:| :----------:|
+| POST    | /account | Create new user account |
+| GET| /account/{accountId} | Get  user account |
+| PUT| /account/{accountId} | Update  user account|
 
 ### Notification
 App notification services based on events (TBC)
 
 | HTTP Method   | Path          | Description| API Security|
-| ------------- |:-------------:| :-----:    | ----------:|
+| ------------- |:-------------:| :-----:    | :----------:|
 | POST    | /notification| Create new subscription for this particular account| |
 | PUT| /notification/{accountId}| Update subscription to notification for this particular account| |
 | POST    | /notification/{accountId}/Publish| Publish notification to the user based on events| |
